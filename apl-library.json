@@ -1,20 +1,20 @@
 {
-  "name": "simple_equ",
-  "package": "simple_equ",
-  "version": "1.0.0",
-  "title": "مكتبة simple_equ — مكتبة algebra للغة APL للغة APL",
-  "description": "مكتبة algebra للغة APL. كلمات عربية للغة APL تلف حزمة algebra.",
-  "entry": "simple_equ_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "simple_equ"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "simple_equ"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-simple_equ"
+ "name": "simple_equ",
+ "package": "simple_equ",
+ "version": "1.0.0",
+ "title": "مكتبة simple_equ للغة APL",
+ "description": "مكتبة algebra للغة APL. كلمات عربية للغة APL تلف حزمة algebra.",
+ "entry": "simple_equ_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "simple_equ"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "simple_equ"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-simple_equ"
 }

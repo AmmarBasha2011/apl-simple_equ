@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة simple_equ للغة APL
 
 مكتبة algebra للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `algebra`.
